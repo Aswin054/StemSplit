@@ -1,0 +1,5 @@
+flask
+spleeter
+numpy
+librosa
+ffmpeg-python
